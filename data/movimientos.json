@@ -1,0 +1,66 @@
+[
+  {
+    "id": "demo-mov-0001",
+    "sku": "TEC-001",
+    "tipo": "ENTRADA",
+    "cantidad": 20,
+    "detalle": "Carga inicial de ejemplo",
+    "fecha": "2026-12-10T08:30"
+  },
+  {
+    "id": "demo-mov-0002",
+    "sku": "TEC-002",
+    "tipo": "ENTRADA",
+    "cantidad": 4,
+    "detalle": "Carga inicial de ejemplo",
+    "fecha": "2026-12-10T08:35"
+  },
+  {
+    "id": "demo-mov-0003",
+    "sku": "MON-001",
+    "tipo": "ENTRADA",
+    "cantidad": 8,
+    "detalle": "Carga inicial de ejemplo",
+    "fecha": "2026-12-10T08:40"
+  },
+  {
+    "id": "demo-mov-0004",
+    "sku": "CAB-001",
+    "tipo": "ENTRADA",
+    "cantidad": 26,
+    "detalle": "Carga inicial de ejemplo",
+    "fecha": "2026-12-10T08:45"
+  },
+  {
+    "id": "demo-mov-0005",
+    "sku": "TEC-001",
+    "tipo": "VENTA",
+    "cantidad": 2,
+    "detalle": "Venta demo-venta-0001",
+    "fecha": "2026-12-12T10:15"
+  },
+  {
+    "id": "demo-mov-0006",
+    "sku": "CAB-001",
+    "tipo": "VENTA",
+    "cantidad": 1,
+    "detalle": "Venta demo-venta-0001",
+    "fecha": "2026-12-12T10:15"
+  },
+  {
+    "id": "demo-mov-0007",
+    "sku": "MON-001",
+    "tipo": "VENTA",
+    "cantidad": 1,
+    "detalle": "Venta demo-venta-0002",
+    "fecha": "2026-12-13T14:32"
+  },
+  {
+    "id": "demo-mov-0008",
+    "sku": "TEC-002",
+    "tipo": "VENTA",
+    "cantidad": 1,
+    "detalle": "Venta demo-venta-0002",
+    "fecha": "2026-12-13T14:32"
+  }
+]

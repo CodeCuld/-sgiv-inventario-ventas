@@ -1,0 +1,12 @@
+[
+  {
+    "id": "demo-pedido-0001",
+    "descripcion": "Reposición de teclados y mouse",
+    "fecha": "2026-12-13T09:00"
+  },
+  {
+    "id": "demo-pedido-0002",
+    "descripcion": "Preparar pedido para oficina central",
+    "fecha": "2026-12-13T11:20"
+  }
+]

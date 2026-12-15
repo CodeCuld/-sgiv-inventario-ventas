@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.sgiv.view.MainWindow">
+  <grid id="root" binding="designerRoot" layout-manager="BorderLayout">
+    <constraints><xy x="20" y="20" width="900" height="600"/></constraints><properties/><border type="none"/>
+    <children>
+      <component id="title" class="javax.swing.JLabel" binding="designerTitle"><constraints><constraint border-constraint="North"/></constraints><properties><text value="Sistema de Gestión de Inventario y Ventas"/></properties></component>
+      <grid id="content" binding="designerContent" layout-manager="GridLayout"><constraints><constraint border-constraint="Center"/></constraints><properties><rows value="1"/><columns value="1"/></properties><border type="none"/><children/></grid>
+    </children>
+  </grid>
+</form>

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "demo-venta-0001",
+    "fecha": "2026-12-12T10:15",
+    "lineas": [
+      {
+        "sku": "TEC-001",
+        "nombre": "Teclado mecánico compacto",
+        "cantidad": 2,
+        "precioUnitario": 129.90
+      },
+      {
+        "sku": "CAB-001",
+        "nombre": "Cable HDMI 2 m",
+        "cantidad": 1,
+        "precioUnitario": 24.90
+      }
+    ],
+    "total": 284.70
+  },
+  {
+    "id": "demo-venta-0002",
+    "fecha": "2026-12-13T14:32",
+    "lineas": [
+      {
+        "sku": "MON-001",
+        "nombre": "Monitor 24 pulgadas",
+        "cantidad": 1,
+        "precioUnitario": 689.00
+      },
+      {
+        "sku": "TEC-002",
+        "nombre": "Mouse inalámbrico",
+        "cantidad": 1,
+        "precioUnitario": 59.50
+      }
+    ],
+    "total": 748.50
+  }
+]

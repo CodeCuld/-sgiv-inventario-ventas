@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.sgiv.view.VentasPanel">
+  <grid id="root" binding="designerRoot" layout-manager="BorderLayout"><constraints><xy x="20" y="20" width="850" height="520"/></constraints><properties/><border type="none"/>
+    <children>
+      <grid id="controls" binding="designerControls" layout-manager="FlowLayout"><constraints><constraint border-constraint="North"/></constraints><properties/><border type="none"/><children>
+        <component id="product" class="javax.swing.JComboBox" binding="designerProductos"><constraints/><properties/></component>
+        <component id="quantity" class="javax.swing.JTextField" binding="designerCantidad"><constraints/><properties/></component>
+      </children></grid>
+      <component id="cart" class="javax.swing.JTable" binding="designerCarrito"><constraints><constraint border-constraint="Center"/></constraints><properties/></component>
+    </children>
+  </grid>
+</form>

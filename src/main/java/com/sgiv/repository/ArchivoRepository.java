@@ -1,0 +1,9 @@
+package com.sgiv.repository;
+import com.google.gson.*;import com.google.gson.reflect.TypeToken;import com.sgiv.model.*;import com.sgiv.service.InventarioService;import java.io.*;import java.lang.reflect.Type;import java.nio.file.*;import java.time.LocalDateTime;import java.util.*;
+public class ArchivoRepository{
+ private final Path dir;private final Gson gson=new GsonBuilder().setPrettyPrinting().registerTypeAdapter(LocalDateTime.class,(JsonSerializer<LocalDateTime>)(x,t,c)->new JsonPrimitive(x.toString())).registerTypeAdapter(LocalDateTime.class,(JsonDeserializer<LocalDateTime>)(x,t,c)->LocalDateTime.parse(x.getAsString())).create();
+ public ArchivoRepository(Path d){dir=d;}private <T>List<T> leer(String f,Type t)throws IOException{Path p=dir.resolve(f);if(!Files.exists(p))return new ArrayList<>();try(Reader r=Files.newBufferedReader(p)){List<T>x=gson.fromJson(r,t);return x==null?new ArrayList<>():x;}}
+ private void escribir(String f,Object o)throws IOException{Files.createDirectories(dir);Path tmp=dir.resolve(f+".tmp"),dst=dir.resolve(f);try(Writer w=Files.newBufferedWriter(tmp)){gson.toJson(o,w);}try{Files.move(tmp,dst,StandardCopyOption.REPLACE_EXISTING,StandardCopyOption.ATOMIC_MOVE);}catch(AtomicMoveNotSupportedException e){Files.move(tmp,dst,StandardCopyOption.REPLACE_EXISTING);}}
+ public void guardar(InventarioService s)throws IOException{escribir("productos.json",s.productos());escribir("ventas.json",s.ventas());escribir("pedidos.json",s.pedidos());escribir("movimientos.json",s.movimientos());}
+ public void cargar(InventarioService s)throws IOException{Type p=new TypeToken<List<Producto>>(){}.getType(),v=new TypeToken<List<Venta>>(){}.getType(),pe=new TypeToken<List<Pedido>>(){}.getType(),m=new TypeToken<List<Movimiento>>(){}.getType();s.cargar(leer("productos.json",p),leer("ventas.json",v),leer("pedidos.json",pe),leer("movimientos.json",m));}
+}

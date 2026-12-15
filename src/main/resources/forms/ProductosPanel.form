@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="com.sgiv.view.ProductosPanel">
+  <grid id="root" binding="designerRoot" layout-manager="BorderLayout"><constraints><xy x="20" y="20" width="850" height="520"/></constraints><properties/><border type="none"/>
+    <children>
+      <grid id="fields" binding="designerFields" layout-manager="GridLayout"><constraints><constraint border-constraint="North"/></constraints><properties><rows value="2"/><columns value="3"/></properties><border type="etched" title="Datos del producto"/><children>
+        <component id="sku" class="javax.swing.JTextField" binding="designerSku"><constraints/><properties/></component>
+        <component id="name" class="javax.swing.JTextField" binding="designerNombre"><constraints/><properties/></component>
+        <component id="price" class="javax.swing.JTextField" binding="designerPrecio"><constraints/><properties/></component>
+      </children></grid>
+      <component id="table" class="javax.swing.JTable" binding="designerTabla"><constraints><constraint border-constraint="Center"/></constraints><properties/></component>
+    </children>
+  </grid>
+</form>
